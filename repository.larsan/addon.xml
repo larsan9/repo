@@ -2,9 +2,9 @@
 <addon id="repository.larsan" name="Larsan Repository" version="1.0.1" provider-name="larsan9">
   <extension point="xbmc.addon.repository" name="Larsan Repository">
     <dir>
-      <info compressed="false">https://raw.githubusercontent.com/larsan9/LarsanRepository/main/addons.xml</info>
-      <checksum>https://raw.githubusercontent.com/larsan9/LarsanRepository/main/addons.xml.md5</checksum>
-      <datadir zip="true">https://raw.githubusercontent.com/larsan9/LarsanRepository/main/zips</datadir>
+      <info compressed="false">https://raw.githubusercontent.com/larsan9/repo/main/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/larsan9/repo/main/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/larsan9/repo/main/zips</datadir>
     </dir>
   </extension>
   <extension point="xbmc.addon.metadata">
@@ -14,7 +14,7 @@
     <description lang="es_ES">Repositorio personal de addons de Kodi mantenido por larsan9.</description>
     <platform>all</platform>
     <license>MIT</license>
-    <source>https://github.com/larsan9/LarsanRepository</source>
+    <source>https://github.com/larsan9/repo</source>
     <assets>
       <icon>icon.png</icon>
     </assets>
